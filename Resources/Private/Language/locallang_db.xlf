@@ -15,9 +15,6 @@
 			<trans-unit id="tx_fourallportal_domain_model_server.username">
 				<source>Username</source>
 			</trans-unit>
-			<trans-unit id="tx_fourallportal_domain_model_server.password">
-				<source>Password</source>
-			</trans-unit>
 			<trans-unit id="tx_fourallportal_domain_model_server.active">
 				<source>Active</source>
 			</trans-unit>
@@ -48,7 +45,7 @@
 			<trans-unit id="tx_fourallportal_domain_model_module.contains_dimensions">
 				<source>Data from module may contain dimensions (disable if possible, for speed)</source>
 			</trans-unit>
-			<trans-unit id="tx_fourallportal_domain_model_module.config_hash">
+			<trans-unit id="tx_fourallportal_domain_model_module.hash">
 				<source>Config Hash</source>
 			</trans-unit>
 			<trans-unit id="tx_fourallportal_domain_model_module.last_event_id">
@@ -161,6 +158,15 @@
             </trans-unit>
             <trans-unit id="tx_fourallportal_domain_model_dimensionmapping.dimensions">
                 <source>Dimensions</source>
+            </trans-unit>
+            <trans-unit id="tx_fourallportal_domain_model_dimensionmapping.metric_or_imperial">
+                <source>Metric/imperial unit</source>
+            </trans-unit>
+            <trans-unit id="tx_fourallportal_domain_model_dimensionmapping.metric_or_imperial.metric">
+                <source>Metric</source>
+            </trans-unit>
+            <trans-unit id="tx_fourallportal_domain_model_dimensionmapping.metric_or_imperial.imperial">
+                <source>Imperial</source>
             </trans-unit>
             <trans-unit id="tx_fourallportal_domain_model_dimension">
                 <source>Dimension</source>
